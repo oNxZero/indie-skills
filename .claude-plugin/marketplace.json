@@ -1,0 +1,14 @@
+{
+  "name": "indie-skills",
+  "owner": {
+    "name": "oNxZero"
+  },
+  "description": "Skills for Claude Code from running small web products end to end: security, shipping, testing, design, Cloudflare, payments, and browser games.",
+  "plugins": [
+    {
+      "name": "indie-skills",
+      "source": "./",
+      "description": "23 skills for building and running small web products: starting a project (with a working starter app), shipping, app security, abuse protection, testing, UI quality, landing pages, SEO, performance, Cloudflare Workers, Stripe, email and DNS, backups, privacy, and multiplayer browser games."
+    }
+  ]
+}

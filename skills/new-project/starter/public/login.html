@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in | My App</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="/">My App</a><nav><a href="/login" data-out>Sign in</a><a href="/account" data-in hidden>Account</a></nav></header>
+<main id="main">
+<section id="login">
+<h1>Sign in</h1>
+<form data-form="login">
+<label>Email<input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="200"></label>
+<p class="msg" role="status"></p>
+<button class="btn">Sign in</button>
+</form>
+<p><a href="#new">New here, or forgot your password?</a></p>
+</section>
+<section id="new" hidden>
+<h1>Choose a password</h1>
+<p>We send you a link. It works the same for a new account and for a forgotten password.</p>
+<form data-form="link">
+<label>Email<input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+<div data-human></div>
+<p class="msg" role="status"></p>
+<button class="btn">Send the link</button>
+</form>
+<p><a href="#login">Back to sign in</a></p>
+</section>
+</main>
+<footer><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="mailto:support@example.com">Contact</a></footer>
+</body>
+</html>

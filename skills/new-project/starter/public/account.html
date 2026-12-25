@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account | My App</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="/">My App</a><nav><a href="/login" data-out>Sign in</a><a href="/account" data-in hidden>Account</a></nav></header>
+<main id="main">
+<h1>Account</h1>
+<p>Signed in as <strong data-email></strong></p>
+<p class="row"><button class="btn quiet" data-do="logout">Sign out</button><button class="btn quiet" data-do="logout-all">Sign out everywhere</button></p>
+<p><a href="/login#new">Change password</a></p>
+<p><a href="/api/account/export">Download my data</a></p>
+<h2>Delete account</h2>
+<p>Everything that belongs to your account is deleted at once. This can't be undone.</p>
+<form data-form="delete">
+<label>Password to confirm<input name="password" type="password" autocomplete="current-password" required maxlength="200"></label>
+<p class="msg" role="status"></p>
+<button class="btn danger">Delete account</button>
+</form>
+</main>
+<footer><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="mailto:support@example.com">Contact</a></footer>
+</body>
+</html>

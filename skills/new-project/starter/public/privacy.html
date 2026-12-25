@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | My App</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="/">My App</a><nav><a href="/login" data-out>Sign in</a><a href="/account" data-in hidden>Account</a></nav></header>
+<main id="main">
+<h1>Privacy</h1>
+<p>TODO: write the policy with the privacy-legal skill. What the starter already does:</p>
+<ul>
+<li>Account: email address, password only as a hash, time of creation. Kept until the account is deleted.</li>
+<li>Cookie "__Host-s": keeps you signed in for 30 days. Nothing else.</li>
+<li>Links in mails: valid for one hour, then deleted.</li>
+<li>Counters against abuse: network and email address only as a keyed hash, for two days at most.</li>
+<li>Cloudflare: hosting, database, sending mail, Turnstile (bot check) on the sign-in page.</li>
+<li>Have I Been Pwned: when you choose a password, the first 5 characters of a hash go to the service, never the password.</li>
+</ul>
+</main>
+<footer><a href="/imprint">Imprint</a><a href="/privacy">Privacy</a><a href="mailto:support@example.com">Contact</a></footer>
+</body>
+</html>
